@@ -68,7 +68,7 @@ export default function RootLayout({
               </a>
             </p>
             <a
-              href="https://github.com/misha-obrezanu/nemotron-resume-scanner"
+              href="https://github.com/mishafyi/nemotron-resume-scanner"
               target="_blank"
               rel="noopener noreferrer"
               className="text-white/50 hover:text-white/80 transition-colors"

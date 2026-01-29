@@ -61,7 +61,7 @@ This split avoids the trade-off between consistency (scoring) and creativity (re
 
 ```bash
 # Clone
-git clone https://github.com/misha-obrezanu/nemotron-resume-scanner.git
+git clone https://github.com/mishafyi/nemotron-resume-scanner.git
 cd nemotron-resume-scanner
 
 # Set up environment
@@ -167,4 +167,4 @@ This project was built for the [NVIDIA GTC DGX Spark contest](https://www.nvidia
 
 MIT — see [LICENSE](LICENSE).
 
-Built by [Misha Obrezanu](https://github.com/misha-obrezanu) as part of [Zero G Talent](https://zerogtalent.com).
+Built by [Misha Obrezanu](https://github.com/mishafyi) as part of [Zero G Talent](https://zerogtalent.com).

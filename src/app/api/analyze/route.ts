@@ -89,7 +89,7 @@ export async function POST(req: NextRequest) {
       headers: {
         "Content-Type": "application/json",
         Authorization: `Bearer ${apiKey}`,
-        "HTTP-Referer": "https://github.com/misha-obrezanu/nemotron-resume-scanner",
+        "HTTP-Referer": "https://github.com/mishafyi/nemotron-resume-scanner",
         "X-Title": "Nemotron Resume Scanner",
       },
       body: JSON.stringify({
