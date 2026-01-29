@@ -137,21 +137,6 @@ No database. No authentication. No payments. Just clone, add a key, and run.
 
 ---
 
-## Differences from the Live Version
-
-This repo is a standalone extraction from [Zero G Talent](https://zerogtalent.com). Here's what changed:
-
-| Feature | Live Version | This Repo |
-|---------|-------------|-----------|
-| Job matching | PostgreSQL full-text search (10K+ jobs) | 30 sample jobs in JSON |
-| Job links | Internal links to job pages | External links to zerogtalent.com |
-| Database | PostgreSQL + Prisma | None |
-| Payments | Stripe integration | Everything unlocked |
-| Monitoring | Sentry error tracking | Console logging |
-| Job loading | "Optimize for this job" from job pages | Manual paste only |
-
----
-
 ## NVIDIA GTC / DGX Spark
 
 This project was built for the [NVIDIA GTC DGX Spark contest](https://www.nvidia.com/en-us/events/dgx-spark/). It demonstrates:
@@ -167,4 +152,4 @@ This project was built for the [NVIDIA GTC DGX Spark contest](https://www.nvidia
 
 MIT — see [LICENSE](LICENSE).
 
-Built by [Misha Obrezanu](https://github.com/mishafyi) as part of [Zero G Talent](https://zerogtalent.com).
+Built by [Misha](https://github.com/mishafyi) as part of [Zero G Talent](https://zerogtalent.com).
